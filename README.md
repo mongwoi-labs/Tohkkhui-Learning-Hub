@@ -6,7 +6,7 @@
 
 **The Open Knowledge Ecosystem**
 
-[**Launch the learning hub**](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Explore resources](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library) · [Find your pathway](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#paths) · [Study studio](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#study-studio)
+[**Launch the learning hub**](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/) · [Explore resources](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#library) · [Find your pathway](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#paths) · [Study studio](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#study-studio)
 
 </div>
 
@@ -18,7 +18,7 @@ Education should never be limited by where someone comes from, what they can aff
 
 Explore free courses, books, lectures, practical projects, and structured learning pathways. Develop real skills, question assumptions, connect ideas across disciplines, and gradually become the architect of your own education.
 
-[Read the full philosophy of TOHKHHUI](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/about.html) — why access matters, how information becomes understanding, and what it means to learn independently.
+[Read the full philosophy of TOHKHHUI](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/about.html) — why access matters, how information becomes understanding, and what it means to learn independently.
 
 ## 02 / The knowledge network
 
@@ -30,11 +30,11 @@ The active collection contains **375 distinct educational URLs**, distributed ac
 
 | Workspace | What you can do | Launch |
 |---|---|---|
-| Resource library | Find books, courses, YouTube lessons, documentation and practice; filter, sort, save and complete resources | [Open library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library) |
-| Learning pathways | Explore domains, search subtopics and follow five-stage roadmaps | [Open pathways](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#paths) |
-| My learning | Resume recently opened resources, manage saved links and track progress | [Open dashboard](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#dashboard) |
-| Study studio | Focus timer, recall journal, weekly study activity and dated review planner | [Open studio](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#study-studio) |
-| About | The philosophy and methodology behind TOHKHHUI | [Read the philosophy](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/about.html) |
+| Resource library | Find books, courses, YouTube lessons, documentation and practice; filter, sort, save and complete resources | [Open library](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#library) |
+| Learning pathways | Explore domains, search subtopics and follow five-stage roadmaps | [Open pathways](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#paths) |
+| My learning | Resume recently opened resources, manage saved links and track progress | [Open dashboard](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#dashboard) |
+| Study studio | Focus timer, recall journal, weekly study activity and dated review planner | [Open studio](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#study-studio) |
+| About | The philosophy and methodology behind TOHKHHUI | [Read the philosophy](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/about.html) |
 
 ## 04 / Explore the 15 domains
 
@@ -87,7 +87,7 @@ Like a creature in the wild searching for sustenance, the independent learner pu
 
 TOHKHHUI exists to turn the struggle for knowledge into shared opportunity, so that future generations can devote more of their energy to learning and less to fighting for the right to learn.
 
-[Read the complete philosophy](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/about.html)
+[Read the complete philosophy](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/about.html)
 
 
 ## 07 / Built for independent learners
