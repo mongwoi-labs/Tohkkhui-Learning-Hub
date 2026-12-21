@@ -167,3 +167,19 @@ html{scroll-padding-top:64px}
 
 /* Editorial colophon — intentionally different from Forge. */
 footer.hub-trust-footer{display:grid;gap:10px;padding:24px 0 20px;margin:36px 0 0;border:0;border-top:1px solid var(--border);text-align:left;background:transparent;font-size:12px;color:var(--muted)}.hub-footer-editorial{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center}.hub-footer-editorial strong{letter-spacing:2px;font-size:12px;color:var(--ink)}.hub-footer-editorial p{margin:0;font-size:12px}.hub-footer-editorial>a{font-size:11px}.hub-legal-links{display:flex;flex-wrap:wrap;gap:5px 16px}.hub-legal-links a{padding:4px 0;color:var(--muted)}.hub-legal-links a:hover{color:var(--accent)}.hub-trust-footer small{font-size:11px;letter-spacing:.2px}.trust-document{max-width:780px;margin:0 auto;padding:clamp(24px,5vw,64px) 22px 48px;line-height:1.7}.trust-document h1{font-size:clamp(36px,6vw,58px);line-height:1.12;margin:16px 0 10px}.trust-document h2{font-size:clamp(20px,3vw,26px);margin:0 0 12px}.trust-document section{border-top:1px solid var(--border);padding:24px 0;scroll-margin-top:16px}.trust-document p{margin:0 0 12px;overflow-wrap:anywhere}.trust-document a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}.trust-document .trust-date{color:var(--muted);font-size:12px}.trust-back{display:inline-block;margin-bottom:28px}.trust-document .eyebrow{margin-top:6px}html:has(.trust-document){scroll-padding-top:16px}
+
+/* AI library quick starts use the same filters and saved progress as the catalog. */
+#library.ai-active > .section-head,
+#library.ai-active .hub-application-bridge,
+#library.ai-active .quick-formats,
+#library.ai-active .notice{display:none}
+.ai-intro:not([hidden]){
+  display:grid;gap:16px;margin:14px 0 22px;padding:clamp(16px,2.5vw,30px);
+  border:1px solid var(--border);border-radius:22px;
+  background:radial-gradient(ellipse at top right,color-mix(in srgb,var(--accent) 16%,transparent),transparent 63%),var(--panel)
+}
+.ai-intro h2{margin:6px 0 12px;font:600 clamp(30px,3vw,44px)/1.1 Georgia,serif;letter-spacing:-.035em}
+.ai-intro p:not(.eyebrow){margin:0;color:var(--muted);max-width:84ch}
+#aiChoices{display:flex;flex-wrap:wrap;gap:8px}
+#aiChoices button{border-radius:30px;padding:9px 15px}
+#aiChoices button[aria-pressed=true]{color:var(--bg);background:var(--accent)}
