@@ -6,7 +6,7 @@
 
 **The Open Knowledge Ecosystem**
 
-[**Launch the learning hub**](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/) · [Explore resources](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#library) · [Find your pathway](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#paths) · [Study studio](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#study-studio)
+[**Launch the learning hub**](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/) · [Free AI Learning](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#ai-learning) · [Explore resources](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#library) · [Find your pathway](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#paths) · [Study studio](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#study-studio)
 
 </div>
 
@@ -22,9 +22,9 @@ Explore free courses, books, lectures, practical projects, and structured learni
 
 ## 02 / The knowledge network
 
-<img src="assets/ecosystem-index.svg" alt="375 active learning links, 15 domains, 408 curriculum topics, 75 roadmap stages" width="100%">
+<img src="assets/ecosystem-index.svg" alt="470 active learning links, 16 domains, 425 curriculum topics, 80 roadmap stages" width="100%">
 
-The active collection contains **375 distinct educational URLs**, distributed across **408 populated topic headings**. The original **2,764-URL historical archive** is preserved separately; its links have not all been individually rechecked for free access. Topic coverage is an initial foundation, not an exhaustive curriculum.
+The active collection contains **470 distinct educational URLs**, distributed across **425 populated topic headings**. The original **2,764-URL historical archive** is preserved separately; its links have not all been individually rechecked for free access. Topic coverage is an initial foundation, not an exhaustive curriculum.
 
 ## 03 / Choose your next step
 
@@ -36,7 +36,7 @@ The active collection contains **375 distinct educational URLs**, distributed ac
 | Study studio | Focus timer, recall journal, weekly study activity and dated review planner | [Open studio](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#study-studio) |
 | About | The philosophy and methodology behind TOHKHHUI | [Read the philosophy](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/about.html) |
 
-## 04 / Explore the 15 domains
+## 04 / Explore the 16 domains
 
 | Domain | Focus | Library |
 |---|---|---|
@@ -44,6 +44,7 @@ The active collection contains **375 distinct educational URLs**, distributed ac
 | **Programming** | Languages, software, tools | [Explore →](resources/programming/README.md) |
 | **Web Development** | Frontend, backend, accessibility | [Explore →](resources/web-development/README.md) |
 | **Cybersecurity** | Security foundations, authorized labs | [Explore →](resources/cybersecurity/README.md) |
+| **[Free AI Learning](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#ai-learning)** | 180 resources, seven credential options and a five-stage roadmap | [Explore →](resources/ai-learning/README.md) |
 | **Artificial Intelligence** | Models, NLP, AI engineering | [Explore →](resources/ai/README.md) |
 | **AI Agents & Automation** | Agents, tools, workflow design | [Explore →](resources/ai-agents/README.md) |
 | **Machine Learning** | Learning algorithms, deep learning | [Explore →](resources/machine-learning/README.md) |
@@ -56,7 +57,7 @@ The active collection contains **375 distinct educational URLs**, distributed ac
 | **Interview Preparation** | Coding practice, complexity | [Explore →](resources/interview-prep/README.md) |
 | **Systems Thinking** | Feedback loops, complexity, simulation | [Explore →](resources/system-thinking/README.md) |
 
-[Complete subdomain directory](SUBDOMAINS.md) · [75 learning stages](CURRICULUM.md)
+[Complete subdomain directory](SUBDOMAINS.md) · [80 learning stages](CURRICULUM.md)
 
 ## 05 / Learning is an active process
 

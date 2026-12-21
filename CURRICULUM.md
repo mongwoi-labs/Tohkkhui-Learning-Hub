@@ -2,6 +2,30 @@
 
 Five stages in each domain. Time ranges are flexible estimates. Use the domain library and demonstrate the listed outcome before progressing.
 
+## Free AI Learning
+
+[Browse the domain](resources/ai-learning/README.md)
+
+### Level 0 — Start from zero
+
+Use Claude 101 or Elements of AI to compare two answers with reliable sources. Record one failure.
+
+### Level 1 — Foundation
+
+Learn Python and linear algebra, then use the Google ML Crash Course to build and test a baseline.
+
+### Level 2 — Intermediate
+
+Train a scikit-learn or PyTorch model. Compare errors on a held-out set and explain a limitation.
+
+### Level 3 — Advanced
+
+Build a small retrieval assistant with open models. Check its citations and measure response quality.
+
+### Level 4 — Professional and research
+
+Compare two systems on the same evaluation set. Publish code, a model card, costs and a reproducible report.
+
 ## Computer Science
 
 ### Level 0 — Start from zero (1–2 weeks)

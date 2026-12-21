@@ -1,8 +1,12 @@
 # Free learning library — source notes
 
-375 distinct educational URLs across 15 domains. All 408 topic headings contain learning resources. Additional course units and chapters are distinct instructional URLs, not independent full courses. Prior entries preserved without blanket re-verification.
+470 distinct educational URLs across 16 domains. All 425 topic headings contain learning resources. Additional course units and chapters are distinct instructional URLs, not independent full courses. Prior entries preserved without blanket re-verification.
 
-[New review evidence](verification/review-2026-11-28-expansion.json)
+## Free AI Learning
+
+[Browse the 180-resource directory](resources/ai-learning/README.md) · [Open the interactive library](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#ai-learning). The new domain contributes 95 additional links and shares 85 existing resources. Optional credentials and computing may cost extra.
+
+[Previous review evidence](verification/review-2026-11-28-expansion.json)
 
 ## Computer Science
 

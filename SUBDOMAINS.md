@@ -1,6 +1,28 @@
 # Curriculum directory
 
-15 domains · 408 topic headings · all populated. Cross-domain references are not counted as additional distinct URLs. A populated topic is not necessarily a complete curriculum.
+16 domains · 425 topic headings · all populated. Cross-domain references are not counted as additional distinct URLs. A populated topic is not necessarily a complete curriculum.
+
+## Free AI Learning
+
+[Open library](resources/ai-learning/README.md)
+
+- Free certificates and badges — 7 cross-listed links
+- AI literacy — 10 resource links
+- AI foundations — 8 resource links
+- Math and Python — 13 resource links
+- Machine learning — 20 resource links
+- Data and evaluation — 10 resource links
+- Deep learning — 19 resource links
+- Generative AI and prompting — 10 resource links
+- Language and transformers — 17 resource links
+- Fine-tuning and alignment — 6 resource links
+- Agents and MCP — 27 resource links
+- Retrieval and embeddings — 5 resource links
+- Vision, audio and multimodal AI — 7 resource links
+- Reinforcement learning and robotics — 7 resource links
+- Deployment and MLOps — 10 resource links
+- Responsible AI — 6 resource links
+- Projects and research — 5 resource links
 
 ## Computer Science Fundamentals
 

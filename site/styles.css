@@ -170,3 +170,19 @@ footer.hub-trust-footer{display:grid;gap:10px;padding:24px 0 20px;margin:36px 0 
 
 /* Editorial learning-to-practice bridge: retains the Hub's own visual identity. */
 .hub-application-bridge{display:grid;gap:18px;margin:20px 0 26px;padding:clamp(16px,3vw,28px);border:1px solid var(--border);border-radius:16px;background:var(--panel);box-shadow:var(--shadow)}.hub-application-intro{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.hub-application-intro>div{flex:1 1 280px}.hub-application-intro h3{margin:3px 0 8px;font-size:clamp(22px,3vw,32px);line-height:1.2;letter-spacing:-.03em}.hub-application-intro p{margin:0;color:var(--muted);max-width:68ch}.hub-application-intro .eyebrow{color:var(--accent);font-size:.74rem;letter-spacing:.12em}.hub-application-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.hub-application-grid article{min-width:0;display:flex;flex-direction:column;gap:9px;padding:14px;border:1px solid var(--border);border-radius:10px;background:var(--panel2)}.hub-application-grid h4{margin:0;font-size:1rem;line-height:1.35}.hub-application-grid p{margin:0;color:var(--muted);font-size:.84rem;line-height:1.6}.hub-application-grid article>div{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:auto}.hub-application-grid a{font-size:.82rem;font-weight:650;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:3px}@media(max-width:1100px){.hub-application-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.hub-application-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* AI library quick starts use the same filters and saved progress as the catalog. */
+#library.ai-active > .section-head,
+#library.ai-active .hub-application-bridge,
+#library.ai-active .quick-formats,
+#library.ai-active .notice{display:none}
+.ai-intro:not([hidden]){
+  display:grid;gap:16px;margin:14px 0 22px;padding:clamp(16px,2.5vw,30px);
+  border:1px solid var(--border);border-radius:22px;
+  background:radial-gradient(ellipse at top right,color-mix(in srgb,var(--accent) 16%,transparent),transparent 63%),var(--panel)
+}
+.ai-intro h2{margin:6px 0 12px;font:600 clamp(30px,3vw,44px)/1.1 Georgia,serif;letter-spacing:-.035em}
+.ai-intro p:not(.eyebrow){margin:0;color:var(--muted);max-width:84ch}
+#aiChoices{display:flex;flex-wrap:wrap;gap:8px}
+#aiChoices button{border-radius:30px;padding:9px 15px}
+#aiChoices button[aria-pressed=true]{color:var(--bg);background:var(--accent)}
