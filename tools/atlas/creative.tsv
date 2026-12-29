@@ -1,0 +1,41 @@
+DaVinci Resolve official training|7|B|Resolve desktop|Learn cutting and color correction from guided exercises.|Match the exposure of two adjacent shots.
+Hugging Face Agents Course|0|B|Python and a browser|Study tool selection and agent reasoning.|Diagram the approval step before a file write.
+OpenAI Agents SDK|0|I|Python, model provider|Coordinate tool calls and handoffs.|Mock a shot-list tool with fixed responses.
+LangGraph|0|A|Python|Design stateful production workflows.|Pause the graph for approval before rendering.
+MCP Python SDK|0|A|Python, compatible client|Connect supervised tools to an agent.|Expose a read-only list of sample shots.
+Lemo Opuscar|13|I|Coding agent, browser|Explore a library of film styles and production recipes.|Block a six-second introduction using original artwork.
+Manim|6|I|Python, optional LaTeX|Animate equations, geometry and mathematical relationships.|Show a unit square under two different linear maps.
+pixelfx|5|I|JavaScript, browser|Compose pixel art effects.|Build a three-color flame loop.
+Video ShotCraft|13|I|Python, FFmpeg|Plan shots and analyze reference timing.|Mark every cut in a clip you recorded.
+Motion Canvas|1|I|TypeScript, Node.js|Sequence vector animation with narration.|Animate a sorting pass with a pause after each swap.
+Remotion|7|I|React, Node.js|Assemble frame-accurate videos in React.|Change the title from input data in two renders.
+Blender manual|2|B|Blender|Learn mesh editing, lighting and rendering.|Light a ceramic cup using two area lights.
+Blender MCP|2|A|Blender, MCP client|Direct scene operations through an agent.|Review a proposed cube placement before approving the action.
+React Three Rapier|4|A|React Three Fiber|Simulate rigid bodies in a web scene.|Compare two bounce heights with different restitution.
+Three.js|2|I|JavaScript, WebGL|Build camera-driven web scenes.|Orbit a faceted model with consistent framing.
+FFmpeg|7|I|Command line|Transcode, trim and mux media locally.|Export a five-second preview with its original audio.
+librosa|8|I|Python|Analyze onsets, rhythm and spectral features.|Compare detected beats to a hand-tapped timeline.
+Kdenlive|7|B|Desktop video editor|Edit and mix layered video tracks.|Cut a dialogue scene with one sound bridge.
+Whisper|8|I|Python, FFmpeg, model files|Transcribe speech to draft captions.|Correct the timing and spelling of one caption.
+Poly Haven|11|B|Browser, 3D editor|Find HDR skies, textures and models.|Render the same object under two skies.
+ambientCG|11|B|Browser, material editor|Explore physically based texture maps.|Change roughness while holding the color constant.
+Wikimedia Commons|11|B|Browser|Find reference images with individual rights statements.|Prepare a creator, license and source credit.
+Teardown|3|I|Claude Code, browser|Explain machinery with exploded Three.js assemblies.|Trace motion from a crank to a piston.
+WebGL Fluid Simulation|5|I|Browser with WebGL|Simulate flowing color on the GPU.|Reveal a word through a short ink transition.
+Spark|2|A|Three.js, WebGL2, splat data|Render prepared 3D Gaussian splats. Capture or reconstruct the scene separately.|Plan a slow camera move through a sample capture.
+Anatomy Reveal|3|I|Coding agent, browser|Build an isometric dissection and reveal film.|Separate a lamp into four functional layers.
+Image to Three.js|2|I|Coding agent, Three.js|Use img2threejs to model an object from a reference image.|Recreate the profile of your own desk lamp.
+Motion Canvas Agent Skill|12|I|Coding agent, TypeScript|Use VideoZero skills to plan animated explanations.|Storyboard a binary search with visible bounds.
+Cinetic|13|I|Coding agent, browser|Plan connected scenes from a storyboard.|Match the last frame of a title to the first product shot.
+Huashu Art Motion|1|I|Coding agent, browser|Study painterly animation techniques.|Tell one idea using two different shape languages.
+REA Video|7|I|Coding agent, video input|Analyze framing, typography and shot timing.|Annotate a clip you own and compare the shot boundaries.
+Rhubarb Lip Sync|9|I|Desktop CLI, voice recording|Convert speech into timed mouth cues for 2D rigs.|Map a recorded greeting to mouth sprites.
+Real-ESRGAN|10|A|Local executable or Python, model weights|Restore images or video frames by upscaling.|Compare a crop before and after restoration for invented details.
+Three.quarks|5|A|JavaScript, Three.js|Build real-time particle effects.|Animate leaves with two wind strengths.
+LottieFiles Motion Design Skill|12|B|Skill reader or coding agent|Apply easing, overlap and anticipation to movement.|Give a bouncing dot a short anticipation phase.
+GSAP Skills|12|I|GSAP, coding agent|Plan reusable timelines and SVG motion.|Sequence a path reveal with an accessible text label.
+OPEN VIDEO EDIT|7|I|Claude Code, Python|Edit talking-head footage with timed graphics.|Adjust a punch-in to land on a spoken phrase.
+MG Styles 15|1|I|Coding agent, rendering tools|Explore fifteen code-driven graphic treatments.|Compare a glass title with a paper collage.
+Anidoodle|1|I|Node.js, Chromium, FFmpeg|Generate repeatable doodle and 3D animations.|Design a countdown with a reproducible seed.
+Huashu Motion|8|I|Coding agent, Node.js, FFmpeg|Plan music and effects before animating.|Cut four title changes to an original beat.
+OpenFilm|13|I|Node.js, compatible agent|Assemble video from shots, titles and audio.|Build a short opener with a source list for each asset.

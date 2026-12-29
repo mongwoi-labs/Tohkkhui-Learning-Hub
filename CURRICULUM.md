@@ -385,3 +385,13 @@ Compare simulation, network effects, decisions and unintended consequences.
 Write a reproducible systems case study with sensitivity analysis.
 
 [Resource library](resources/system-thinking/README.md)
+
+## Agentic Filmmaking & Creative Engineering
+
+[Open the production workshop](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/creative-engineering.html#curriculum)
+
+1. Write a one-minute script and draw six storyboard panels.
+2. Build a shot planner that pauses for human approval.
+3. Animate a title, a data graphic and a 3D scene.
+4. Cut the film, synchronize sound and verify captions.
+5. Deliver a 60-second film with source credits, rights checks and a reproducible workflow.

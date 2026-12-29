@@ -22,9 +22,9 @@ Explore free courses, books, lectures, practical projects, and structured learni
 
 ## 02 / The knowledge network
 
-<img src="assets/ecosystem-index.svg" alt="470 active learning links, 16 domains, 425 curriculum topics, 80 roadmap stages" width="100%">
+<img src="assets/ecosystem-index.svg" alt="510 active learning links, 17 domains, 430 curriculum topics, 85 roadmap stages" width="100%">
 
-The active collection contains **470 distinct educational URLs**, distributed across **425 populated topic headings**. The original **2,764-URL historical archive** is preserved separately; its links have not all been individually rechecked for free access. Topic coverage is an initial foundation, not an exhaustive curriculum.
+The active collection contains **510 distinct educational URLs**, distributed across **430 populated topic headings**. The original **2,764-URL historical archive** is preserved separately; its links have not all been individually rechecked for free access. Topic coverage is an initial foundation, not an exhaustive curriculum.
 
 ## 03 / Choose your next step
 
@@ -36,7 +36,7 @@ The active collection contains **470 distinct educational URLs**, distributed ac
 | Study studio | Focus timer, recall journal, weekly study activity and dated review planner | [Open studio](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#study-studio) |
 | About | The philosophy and methodology behind TOHKHHUI | [Read the philosophy](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/about.html) |
 
-## 04 / Explore the 16 domains
+## 04 / Explore the 17 domains
 
 | Domain | Focus | Library |
 |---|---|---|
@@ -56,8 +56,9 @@ The active collection contains **470 distinct educational URLs**, distributed ac
 | **Entrepreneurship** | Ventures, product, entrepreneurship | [Explore →](resources/tech-startup/README.md) |
 | **Interview Preparation** | Coding practice, complexity | [Explore →](resources/interview-prep/README.md) |
 | **Systems Thinking** | Feedback loops, complexity, simulation | [Explore →](resources/system-thinking/README.md) |
+| **[Agentic Filmmaking & Creative Engineering](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/creative-engineering.html)** | Storyboarding, supervised workflows, 3D, motion and audio | [Explore →](site/creative-engineering.html) |
 
-[Complete subdomain directory](SUBDOMAINS.md) · [80 learning stages](CURRICULUM.md)
+[Complete subdomain directory](SUBDOMAINS.md) · [85 learning stages](CURRICULUM.md)
 
 ## 05 / Learning is an active process
 
@@ -104,6 +105,8 @@ TOHKHHUI exists to turn the struggle for knowledge into shared opportunity, so t
 | Privacy | Local browser storage; no mandatory account or paid membership |
 
 ## 08 / Engineering and maintenance
+
+[Aurora Atlas build and release notes](AURORA-ATLAS.md)
 
 TOHKHHUI is a static HTML, CSS and JavaScript project hosted on GitHub Pages. The public site uses repository-hosted assets and requires no animation framework or external account.
 

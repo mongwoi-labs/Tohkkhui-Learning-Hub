@@ -1,6 +1,10 @@
 # Free learning library — source notes
 
-470 distinct educational URLs across 16 domains. All 425 topic headings contain learning resources. Additional course units and chapters are distinct instructional URLs, not independent full courses. Prior entries preserved without blanket re-verification.
+510 distinct educational URLs across 17 domains. All 430 topic headings contain learning resources. Additional course units and chapters are distinct instructional URLs, not independent full courses. Prior entries preserved without blanket re-verification.
+
+## Creative Engineering
+
+[Explore 41 tools and learning resources](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/creative-engineering.html). DaVinci Resolve training also appears in the pre-existing catalog. [Tool descriptions and exercises](tools/atlas/creative.tsv) and [license metadata](tools/atlas/licenses.json) are maintained with the site.
 
 ## Free AI Learning
 

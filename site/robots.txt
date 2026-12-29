@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/sitemap.xml

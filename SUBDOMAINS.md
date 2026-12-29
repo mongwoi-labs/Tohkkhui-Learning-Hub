@@ -1,6 +1,6 @@
 # Curriculum directory
 
-16 domains · 425 topic headings · all populated. Cross-domain references are not counted as additional distinct URLs. A populated topic is not necessarily a complete curriculum.
+17 domains · 430 topic headings · all populated. Cross-domain references are not counted as additional distinct URLs. A populated topic is not necessarily a complete curriculum.
 
 ## Free AI Learning
 
@@ -506,3 +506,13 @@
 - Complexity — 1 resource links
 - Systems methods — 1 resource links
 - Simulation — 2 resource links
+
+## Agentic Filmmaking & Creative Engineering
+
+[Open the academy](https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/creative-engineering.html)
+
+- Agentic AI
+- Motion graphics
+- 3D and simulation
+- Editing and audio
+- Creative assets
